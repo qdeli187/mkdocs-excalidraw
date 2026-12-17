@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.6.5](https://github.com/qdeli187/mkdocs-excalidraw/compare/v0.6.4...v0.6.5) (2026-12-17)
+
+
+### Bug Fixes
+
+* **js dependencies:** bump cross-spawn from 7.0.6 to 7.1.2 in /excalidraw-renderer ([#92](https://github.com/qdeli187/mkdocs-excalidraw/issues/92)) ([c96750e](https://github.com/qdeli187/mkdocs-excalidraw/commit/c96750e97cf20750688c5abee20ed47832e76b81))
+* **js dependencies:** bump cross-spawn in /excalidraw-renderer ([c96750e](https://github.com/qdeli187/mkdocs-excalidraw/commit/c96750e97cf20750688c5abee20ed47832e76b81))
+* **js dependencies:** bump dompurify from 3.4.11 to 3.5.1 in /excalidraw-renderer ([#88](https://github.com/qdeli187/mkdocs-excalidraw/issues/88)) ([a83731e](https://github.com/qdeli187/mkdocs-excalidraw/commit/a83731ed89d7d22bdacba0e0fe68a5182bbaa6a8))
+* **js dependencies:** bump dompurify in /excalidraw-renderer ([a83731e](https://github.com/qdeli187/mkdocs-excalidraw/commit/a83731ed89d7d22bdacba0e0fe68a5182bbaa6a8))
+* **js dependencies:** bump immutable from 4.3.7 to 4.3.9 in /excalidraw-renderer ([#87](https://github.com/qdeli187/mkdocs-excalidraw/issues/87)) ([5200c3f](https://github.com/qdeli187/mkdocs-excalidraw/commit/5200c3febedbbec79702d842bcddd4a67c9ac92c))
+* **js dependencies:** bump immutable in /excalidraw-renderer ([5200c3f](https://github.com/qdeli187/mkdocs-excalidraw/commit/5200c3febedbbec79702d842bcddd4a67c9ac92c))
+* **js dependencies:** bump mermaid from 11.15.0 to 11.17.2 in /excalidraw-renderer ([#89](https://github.com/qdeli187/mkdocs-excalidraw/issues/89)) ([1c01222](https://github.com/qdeli187/mkdocs-excalidraw/commit/1c01222e410b6a5aac2fa0d6700432fb8612e932))
+* **js dependencies:** bump mermaid in /excalidraw-renderer ([1c01222](https://github.com/qdeli187/mkdocs-excalidraw/commit/1c01222e410b6a5aac2fa0d6700432fb8612e932))
+* **js dependencies:** bump source-map-js from 1.2.1 to 1.3.0 in /excalidraw-renderer ([#90](https://github.com/qdeli187/mkdocs-excalidraw/issues/90)) ([6215ca5](https://github.com/qdeli187/mkdocs-excalidraw/commit/6215ca528dd87dca3ffc57b34a4fa1118d225470))
+* **js dependencies:** bump source-map-js in /excalidraw-renderer ([6215ca5](https://github.com/qdeli187/mkdocs-excalidraw/commit/6215ca528dd87dca3ffc57b34a4fa1118d225470))
+* **python dependencies:** bump bracex from 2.6 to 3.0 ([#91](https://github.com/qdeli187/mkdocs-excalidraw/issues/91)) ([ce1e016](https://github.com/qdeli187/mkdocs-excalidraw/commit/ce1e016e3dfadac1b174138c23410967e8bf0ffa))
+* **python dependencies:** bump bracex from 3.0 to 3.1 ([#94](https://github.com/qdeli187/mkdocs-excalidraw/issues/94)) ([1855bd3](https://github.com/qdeli187/mkdocs-excalidraw/commit/1855bd32c0c2b7f844efc751a89a733372ff9961))
+* **python dependencies:** bump certifi from 2025.11.12 to 2026.10.18 ([#82](https://github.com/qdeli187/mkdocs-excalidraw/issues/82)) ([e241bdc](https://github.com/qdeli187/mkdocs-excalidraw/commit/e241bdc98a845abe6da6146ff8faa816684e5705))
+* **python dependencies:** bump idna from 3.11 to 3.15 ([#84](https://github.com/qdeli187/mkdocs-excalidraw/issues/84)) ([bb6d673](https://github.com/qdeli187/mkdocs-excalidraw/commit/bb6d673b427ade88f26ea084c85ee725c236d2aa))
+* **python dependencies:** bump pygments from 2.19.2 to 2.20.0 ([#85](https://github.com/qdeli187/mkdocs-excalidraw/issues/85)) ([01f972e](https://github.com/qdeli187/mkdocs-excalidraw/commit/01f972eeaaff22e827ef21e1074eba2126003cb5))
+* **python dependencies:** bump pymdown-extensions from 10.19.1 to 11.0.1 ([#86](https://github.com/qdeli187/mkdocs-excalidraw/issues/86)) ([ca14d79](https://github.com/qdeli187/mkdocs-excalidraw/commit/ca14d795f69ad4e3d2808f9fc2849cb8908a8f52))
+* **python dependencies:** bump requests from 2.32.5 to 2.33.0 ([#81](https://github.com/qdeli187/mkdocs-excalidraw/issues/81)) ([718c4fc](https://github.com/qdeli187/mkdocs-excalidraw/commit/718c4fc0762c5836172cffa32ad78e3f08f78128))
+* **python dependencies:** bump urllib3 from 2.6.2 to 2.8.0 ([#83](https://github.com/qdeli187/mkdocs-excalidraw/issues/83)) ([56dea75](https://github.com/qdeli187/mkdocs-excalidraw/commit/56dea758a882605e6abced7b57aee61aad22111f))
+
 ## [0.6.4](https://github.com/qdeli187/mkdocs-excalidraw/compare/v0.6.3...v0.6.4) (2026-11-10)
 
 
